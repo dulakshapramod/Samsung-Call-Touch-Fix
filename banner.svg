@@ -1,0 +1,24 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10253f"/><stop offset="1" stop-color="#352453"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#446383"/><stop offset="1" stop-color="#20344e"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="30"/></filter>
+</defs>
+<rect width="1000" height="300" rx="26" fill="url(#bg)"/>
+<circle cx="850" cy="50" r="100" fill="#579df3" opacity=".32" filter="url(#blur)"/>
+<circle cx="700" cy="260" r="90" fill="#a568e7" opacity=".28" filter="url(#blur)"/>
+<text x="54" y="80" fill="#9bd6ff" font-family="Arial,sans-serif" font-size="17" font-weight="bold" letter-spacing="3">ANDROID UTILITY</text>
+<text x="52" y="143" fill="#ffffff" font-family="Arial,sans-serif" font-size="43" font-weight="bold">Samsung Call Touch Fix</text>
+<text x="55" y="189" fill="#c4d6ec" font-family="Arial,sans-serif" font-size="20">Incoming-call touch assistance for rooted Samsung devices</text>
+<rect x="55" y="219" width="112" height="32" rx="16" fill="url(#glass)" stroke="#6688ab"/>
+<text x="77" y="241" fill="#dbeaff" font-family="Arial,sans-serif" font-size="15">Kotlin</text>
+<rect x="178" y="219" width="136" height="32" rx="16" fill="url(#glass)" stroke="#6688ab"/>
+<text x="197" y="241" fill="#dbeaff" font-family="Arial,sans-serif" font-size="15">Android</text>
+<g transform="translate(790 34)">
+<rect width="132" height="230" rx="26" fill="#14253d" stroke="#90b8e4" stroke-width="2"/>
+<rect x="9" y="12" width="114" height="206" rx="19" fill="url(#glass)"/>
+<rect x="47" y="16" width="38" height="7" rx="4" fill="#14253d"/>
+<circle cx="66" cy="112" r="35" fill="#315c82" stroke="#9bd6ff"/>
+<path d="M50 95 Q46 99 53 110 Q66 128 79 126 L84 117 L72 110 L66 116 Q57 110 56 105 L62 100 L55 91 Z" fill="#d5edff"/>
+</g>
+</svg>
